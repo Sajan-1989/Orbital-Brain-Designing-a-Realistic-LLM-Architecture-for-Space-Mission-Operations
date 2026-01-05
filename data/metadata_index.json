@@ -1,0 +1,462 @@
+[
+  {
+    "type": "TLE",
+    "mission_id": "MISSION_ALPHA",
+    "source": "CelesTrak",
+    "path": "data\\tle\\2026/01/05\\MISSION_ALPHA.tle",
+    "ingested_at": "2026-01-05T10:06:05.613159Z",
+    "checksum": "639cab91f5ecd364add736b167acab404f0b50e6ad1ac06b416785b216b5b6a6",
+    "state_id": "STATE_01_SUNLIT_NOMINAL",
+    "state_timestamp": "2026-01-05T09:46:00Z"
+  },
+  {
+    "type": "OEM",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\oem\\MISSION_ALPHA\\oem_20260105T094600000000Z.txt",
+    "ingested_at": "2026-01-05T10:06:05.617654Z",
+    "checksum": "2b77c370c9ba32b7cba47f3342d5964ad03617540089593c33f27ed18be9d806",
+    "state_id": "STATE_01_SUNLIT_NOMINAL",
+    "state_timestamp": "2026-01-05T09:46:00Z"
+  },
+  {
+    "type": "AEM",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\aem\\MISSION_ALPHA\\aem_20260105T094600000000Z.txt",
+    "ingested_at": "2026-01-05T10:06:05.625330Z",
+    "checksum": "b9eb785c13536645a8c8cf94c75d93704dcbe9001c890d7846118a4dbb357215",
+    "state_id": "STATE_01_SUNLIT_NOMINAL",
+    "state_timestamp": "2026-01-05T09:46:00Z"
+  },
+  {
+    "type": "Telemetry",
+    "spacecraft_id": "SC_ALPHA",
+    "path": "data\\telemetry\\SC_ALPHA\\telemetry_20260105T094600000000Z.json",
+    "ingested_at": "2026-01-05T10:06:05.630923Z",
+    "checksum": "82b1418215eb6f690aac069623d4d9fbb9a4a6517c439fbd7546027fdf4c6e1e",
+    "state_id": "STATE_01_SUNLIT_NOMINAL",
+    "state_timestamp": "2026-01-05T09:46:00Z"
+  },
+  {
+    "type": "LOG",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\logs\\MISSION_ALPHA\\log_20260105T094600000000Z.txt",
+    "ingested_at": "2026-01-05T10:06:05.636574Z",
+    "checksum": "040024e1233cf42ee8fb231e0bdef99c6f18ec25eff77c8853492c6ca5a664e3",
+    "state_id": "STATE_01_SUNLIT_NOMINAL",
+    "state_timestamp": "2026-01-05T09:46:00Z"
+  },
+  {
+    "type": "TLE",
+    "mission_id": "MISSION_ALPHA",
+    "source": "CelesTrak",
+    "path": "data\\tle\\2026/01/05\\MISSION_ALPHA.tle",
+    "ingested_at": "2026-01-05T10:06:05.643943Z",
+    "checksum": "261571691ce7d136b3c2f4cf527332b10cde16ede18a32ca22a97320c3719ee8",
+    "state_id": "STATE_02_DAY_EDGE",
+    "state_timestamp": "2026-01-05T09:51:00Z"
+  },
+  {
+    "type": "OEM",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\oem\\MISSION_ALPHA\\oem_20260105T095100000000Z.txt",
+    "ingested_at": "2026-01-05T10:06:05.649442Z",
+    "checksum": "4c8b4f91169d6d43e2f9b8e94681c6131054142d036fb96de163a0913b87b5ee",
+    "state_id": "STATE_02_DAY_EDGE",
+    "state_timestamp": "2026-01-05T09:51:00Z"
+  },
+  {
+    "type": "AEM",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\aem\\MISSION_ALPHA\\aem_20260105T095100000000Z.txt",
+    "ingested_at": "2026-01-05T10:06:05.655179Z",
+    "checksum": "e2656e1cfb93534d3b30428b64f6b31b4345234146a0e1cc240edc7d1182336d",
+    "state_id": "STATE_02_DAY_EDGE",
+    "state_timestamp": "2026-01-05T09:51:00Z"
+  },
+  {
+    "type": "Telemetry",
+    "spacecraft_id": "SC_ALPHA",
+    "path": "data\\telemetry\\SC_ALPHA\\telemetry_20260105T095100000000Z.json",
+    "ingested_at": "2026-01-05T10:06:05.662910Z",
+    "checksum": "3f050dee4d71307a1e3df4b2404187247dbf3aae8c1cf6fabd635074ee012a6f",
+    "state_id": "STATE_02_DAY_EDGE",
+    "state_timestamp": "2026-01-05T09:51:00Z"
+  },
+  {
+    "type": "LOG",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\logs\\MISSION_ALPHA\\log_20260105T095100000000Z.txt",
+    "ingested_at": "2026-01-05T10:06:05.669289Z",
+    "checksum": "4da076f0c2a6d6ed90f0e65aab0d56789e3cc89a4cc92ed5bf1116149bfabf47",
+    "state_id": "STATE_02_DAY_EDGE",
+    "state_timestamp": "2026-01-05T09:51:00Z"
+  },
+  {
+    "type": "TLE",
+    "mission_id": "MISSION_ALPHA",
+    "source": "CelesTrak",
+    "path": "data\\tle\\2026/01/05\\MISSION_ALPHA.tle",
+    "ingested_at": "2026-01-05T10:06:05.676476Z",
+    "checksum": "48402234f6cb637f6dbe967c161b9d6e1ec55a03abba6d22c4cdf7f9335f022b",
+    "state_id": "STATE_03_ECLIPSE_ENTRY",
+    "state_timestamp": "2026-01-05T09:56:00Z"
+  },
+  {
+    "type": "OEM",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\oem\\MISSION_ALPHA\\oem_20260105T095600000000Z.txt",
+    "ingested_at": "2026-01-05T10:06:05.683464Z",
+    "checksum": "8baaaeb7509bc4d125224b2f0934fb66767d8d2ac41c9bf568041fec6bc95b28",
+    "state_id": "STATE_03_ECLIPSE_ENTRY",
+    "state_timestamp": "2026-01-05T09:56:00Z"
+  },
+  {
+    "type": "AEM",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\aem\\MISSION_ALPHA\\aem_20260105T095600000000Z.txt",
+    "ingested_at": "2026-01-05T10:06:05.692306Z",
+    "checksum": "4bc0b5152d2df3d0ddfe9e56875f4c0f6913648693fb02e5a9df961366ae8964",
+    "state_id": "STATE_03_ECLIPSE_ENTRY",
+    "state_timestamp": "2026-01-05T09:56:00Z"
+  },
+  {
+    "type": "Telemetry",
+    "spacecraft_id": "SC_ALPHA",
+    "path": "data\\telemetry\\SC_ALPHA\\telemetry_20260105T095600000000Z.json",
+    "ingested_at": "2026-01-05T10:06:05.697398Z",
+    "checksum": "d1f772e37b4406fe477158fabe53fdbb1a2475df3012d6e4fbfb3730ef89cf71",
+    "state_id": "STATE_03_ECLIPSE_ENTRY",
+    "state_timestamp": "2026-01-05T09:56:00Z"
+  },
+  {
+    "type": "LOG",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\logs\\MISSION_ALPHA\\log_20260105T095600000000Z.txt",
+    "ingested_at": "2026-01-05T10:06:05.704434Z",
+    "checksum": "9fb0e9acbd39afb5ce0b30aa52ae6532a2961e5ed8c63dce897671555c9da46a",
+    "state_id": "STATE_03_ECLIPSE_ENTRY",
+    "state_timestamp": "2026-01-05T09:56:00Z"
+  },
+  {
+    "type": "TLE",
+    "mission_id": "MISSION_ALPHA",
+    "source": "CelesTrak",
+    "path": "data\\tle\\2026/01/05\\MISSION_ALPHA.tle",
+    "ingested_at": "2026-01-05T10:06:05.710267Z",
+    "checksum": "57e6509f2118f47b4d26f31396b87c166724a17e52125079a715f46324f740a5",
+    "state_id": "STATE_04_ECLIPSE_MID",
+    "state_timestamp": "2026-01-05T10:01:00Z"
+  },
+  {
+    "type": "OEM",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\oem\\MISSION_ALPHA\\oem_20260105T100100000000Z.txt",
+    "ingested_at": "2026-01-05T10:06:05.718243Z",
+    "checksum": "54b8dc17b38865ef8a03fb94bc2ecdf1f761914bb4baa40fb3054d57bebb71fd",
+    "state_id": "STATE_04_ECLIPSE_MID",
+    "state_timestamp": "2026-01-05T10:01:00Z"
+  },
+  {
+    "type": "AEM",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\aem\\MISSION_ALPHA\\aem_20260105T100100000000Z.txt",
+    "ingested_at": "2026-01-05T10:06:05.725769Z",
+    "checksum": "071730fb9e255c2101a7b3c87302268d12b5e0dc5a13d4f8b2df7beffb4470a9",
+    "state_id": "STATE_04_ECLIPSE_MID",
+    "state_timestamp": "2026-01-05T10:01:00Z"
+  },
+  {
+    "type": "Telemetry",
+    "spacecraft_id": "SC_ALPHA",
+    "path": "data\\telemetry\\SC_ALPHA\\telemetry_20260105T100100000000Z.json",
+    "ingested_at": "2026-01-05T10:06:05.734265Z",
+    "checksum": "5471ac443a2f535e098b93237f7e6e6e91602f9af169495147333c8ec5047887",
+    "state_id": "STATE_04_ECLIPSE_MID",
+    "state_timestamp": "2026-01-05T10:01:00Z"
+  },
+  {
+    "type": "LOG",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\logs\\MISSION_ALPHA\\log_20260105T100100000000Z.txt",
+    "ingested_at": "2026-01-05T10:06:05.743462Z",
+    "checksum": "2d9985e8e5c1bb1501372a8d492c4cb98f09571de8502e953a588fae34431de5",
+    "state_id": "STATE_04_ECLIPSE_MID",
+    "state_timestamp": "2026-01-05T10:01:00Z"
+  },
+  {
+    "type": "TLE",
+    "mission_id": "MISSION_ALPHA",
+    "source": "CelesTrak",
+    "path": "data\\tle\\2026/01/05\\MISSION_ALPHA.tle",
+    "ingested_at": "2026-01-05T10:06:05.752214Z",
+    "checksum": "ed824d891f0c72e80d6621928eb96e88664dd5828d0fb3de7ef997272ccf68ba",
+    "state_id": "STATE_05_ECLIPSE_EXIT",
+    "state_timestamp": "2026-01-05T10:06:00Z"
+  },
+  {
+    "type": "OEM",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\oem\\MISSION_ALPHA\\oem_20260105T100600000000Z.txt",
+    "ingested_at": "2026-01-05T10:06:05.759611Z",
+    "checksum": "d2fbf9982706abd9304593039ce9111ff5a231acd22c46cbc269e2aa8dc6fffe",
+    "state_id": "STATE_05_ECLIPSE_EXIT",
+    "state_timestamp": "2026-01-05T10:06:00Z"
+  },
+  {
+    "type": "AEM",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\aem\\MISSION_ALPHA\\aem_20260105T100600000000Z.txt",
+    "ingested_at": "2026-01-05T10:06:05.768792Z",
+    "checksum": "ee78257875db02986b9dbb19036062775f6f71d9eafe053945eb48be431a1d06",
+    "state_id": "STATE_05_ECLIPSE_EXIT",
+    "state_timestamp": "2026-01-05T10:06:00Z"
+  },
+  {
+    "type": "Telemetry",
+    "spacecraft_id": "SC_ALPHA",
+    "path": "data\\telemetry\\SC_ALPHA\\telemetry_20260105T100600000000Z.json",
+    "ingested_at": "2026-01-05T10:06:05.779036Z",
+    "checksum": "73f5eec3e1ff32472e0e55ec5cff15b4dfbb2f395121df8ca22f6aeb31a75ed9",
+    "state_id": "STATE_05_ECLIPSE_EXIT",
+    "state_timestamp": "2026-01-05T10:06:00Z"
+  },
+  {
+    "type": "LOG",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\logs\\MISSION_ALPHA\\log_20260105T100600000000Z.txt",
+    "ingested_at": "2026-01-05T10:06:05.787564Z",
+    "checksum": "d4683064c35ed9cf18dc587d65ce570cfc3400effe9351ca7434e0b5079df120",
+    "state_id": "STATE_05_ECLIPSE_EXIT",
+    "state_timestamp": "2026-01-05T10:06:00Z"
+  },
+  {
+    "type": "TLE",
+    "mission_id": "MISSION_ALPHA",
+    "source": "CelesTrak",
+    "path": "data\\tle\\2026/01/05\\MISSION_ALPHA.tle",
+    "ingested_at": "2026-01-05T12:34:46.509614Z",
+    "checksum": "639cab91f5ecd364add736b167acab404f0b50e6ad1ac06b416785b216b5b6a6",
+    "state_id": "STATE_01_SUNLIT_NOMINAL",
+    "state_timestamp": "2026-01-05T12:14:00Z"
+  },
+  {
+    "type": "OEM",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\oem\\MISSION_ALPHA\\oem_20260105T121400000000Z.txt",
+    "ingested_at": "2026-01-05T12:34:46.519276Z",
+    "checksum": "e814e4988cee6b33232c8e176d733b533ca831ba1e8966d622258f81d9c75918",
+    "state_id": "STATE_01_SUNLIT_NOMINAL",
+    "state_timestamp": "2026-01-05T12:14:00Z"
+  },
+  {
+    "type": "AEM",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\aem\\MISSION_ALPHA\\aem_20260105T121400000000Z.txt",
+    "ingested_at": "2026-01-05T12:34:46.537895Z",
+    "checksum": "5fc7a84a84b748c441d81887ecb0a3ce38f0d3d4a1e3ddc8324d05db9aac9f2b",
+    "state_id": "STATE_01_SUNLIT_NOMINAL",
+    "state_timestamp": "2026-01-05T12:14:00Z"
+  },
+  {
+    "type": "Telemetry",
+    "spacecraft_id": "SC_ALPHA",
+    "path": "data\\telemetry\\SC_ALPHA\\telemetry_20260105T121400000000Z.json",
+    "ingested_at": "2026-01-05T12:34:46.551119Z",
+    "checksum": "79732acb265c2dd5411a2893464c897e0ebbb9336fab56a1f095ed54f1f8c10e",
+    "state_id": "STATE_01_SUNLIT_NOMINAL",
+    "state_timestamp": "2026-01-05T12:14:00Z"
+  },
+  {
+    "type": "LOG",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\logs\\MISSION_ALPHA\\log_20260105T121400000000Z.txt",
+    "ingested_at": "2026-01-05T12:34:46.565947Z",
+    "checksum": "1d6240187e6087137b5539b3039041943467cd5ec116d80bed52b27732479154",
+    "state_id": "STATE_01_SUNLIT_NOMINAL",
+    "state_timestamp": "2026-01-05T12:14:00Z"
+  },
+  {
+    "type": "TLE",
+    "mission_id": "MISSION_ALPHA",
+    "source": "CelesTrak",
+    "path": "data\\tle\\2026/01/05\\MISSION_ALPHA.tle",
+    "ingested_at": "2026-01-05T12:34:46.578666Z",
+    "checksum": "261571691ce7d136b3c2f4cf527332b10cde16ede18a32ca22a97320c3719ee8",
+    "state_id": "STATE_02_DAY_EDGE",
+    "state_timestamp": "2026-01-05T12:19:00Z"
+  },
+  {
+    "type": "OEM",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\oem\\MISSION_ALPHA\\oem_20260105T121900000000Z.txt",
+    "ingested_at": "2026-01-05T12:34:46.594408Z",
+    "checksum": "c47e89d35e9d08b290cdf38f451a275f2e3e51e0e03e6cdf65fa2ab7b2dc43af",
+    "state_id": "STATE_02_DAY_EDGE",
+    "state_timestamp": "2026-01-05T12:19:00Z"
+  },
+  {
+    "type": "AEM",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\aem\\MISSION_ALPHA\\aem_20260105T121900000000Z.txt",
+    "ingested_at": "2026-01-05T12:34:46.610431Z",
+    "checksum": "81334bb5be0f64357a53209b2087c47376e270ccccdb10e603cff5ee141b4053",
+    "state_id": "STATE_02_DAY_EDGE",
+    "state_timestamp": "2026-01-05T12:19:00Z"
+  },
+  {
+    "type": "Telemetry",
+    "spacecraft_id": "SC_ALPHA",
+    "path": "data\\telemetry\\SC_ALPHA\\telemetry_20260105T121900000000Z.json",
+    "ingested_at": "2026-01-05T12:34:46.623223Z",
+    "checksum": "f57d314ca75b321700e2b334c7d307a9657381cf7a100fef85700983a766c903",
+    "state_id": "STATE_02_DAY_EDGE",
+    "state_timestamp": "2026-01-05T12:19:00Z"
+  },
+  {
+    "type": "LOG",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\logs\\MISSION_ALPHA\\log_20260105T121900000000Z.txt",
+    "ingested_at": "2026-01-05T12:34:46.641692Z",
+    "checksum": "edfe665853ba99aee7a6b193b3b76d9689fd9ce4e244bed2c500a40603d4345d",
+    "state_id": "STATE_02_DAY_EDGE",
+    "state_timestamp": "2026-01-05T12:19:00Z"
+  },
+  {
+    "type": "TLE",
+    "mission_id": "MISSION_ALPHA",
+    "source": "CelesTrak",
+    "path": "data\\tle\\2026/01/05\\MISSION_ALPHA.tle",
+    "ingested_at": "2026-01-05T12:34:46.657280Z",
+    "checksum": "48402234f6cb637f6dbe967c161b9d6e1ec55a03abba6d22c4cdf7f9335f022b",
+    "state_id": "STATE_03_ECLIPSE_ENTRY",
+    "state_timestamp": "2026-01-05T12:24:00Z"
+  },
+  {
+    "type": "OEM",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\oem\\MISSION_ALPHA\\oem_20260105T122400000000Z.txt",
+    "ingested_at": "2026-01-05T12:34:46.670711Z",
+    "checksum": "06d5ddaf679233b95660f7fc39da496317d2fbd9f02ff2ee9ee642c62617b42d",
+    "state_id": "STATE_03_ECLIPSE_ENTRY",
+    "state_timestamp": "2026-01-05T12:24:00Z"
+  },
+  {
+    "type": "AEM",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\aem\\MISSION_ALPHA\\aem_20260105T122400000000Z.txt",
+    "ingested_at": "2026-01-05T12:34:46.688107Z",
+    "checksum": "01e1bd2c68a02fa22727b592a42034c31f17c621f44679106fd6501d5333d185",
+    "state_id": "STATE_03_ECLIPSE_ENTRY",
+    "state_timestamp": "2026-01-05T12:24:00Z"
+  },
+  {
+    "type": "Telemetry",
+    "spacecraft_id": "SC_ALPHA",
+    "path": "data\\telemetry\\SC_ALPHA\\telemetry_20260105T122400000000Z.json",
+    "ingested_at": "2026-01-05T12:34:46.703708Z",
+    "checksum": "4fd02e0fd41715839767c967f11d27aada9b747ae69c4dbc5b0a5b1922dd7078",
+    "state_id": "STATE_03_ECLIPSE_ENTRY",
+    "state_timestamp": "2026-01-05T12:24:00Z"
+  },
+  {
+    "type": "LOG",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\logs\\MISSION_ALPHA\\log_20260105T122400000000Z.txt",
+    "ingested_at": "2026-01-05T12:34:46.719538Z",
+    "checksum": "75df907382eb54ca257e318b4b954693b7888294ea4c3b9d3ad0f423d7c5f7de",
+    "state_id": "STATE_03_ECLIPSE_ENTRY",
+    "state_timestamp": "2026-01-05T12:24:00Z"
+  },
+  {
+    "type": "TLE",
+    "mission_id": "MISSION_ALPHA",
+    "source": "CelesTrak",
+    "path": "data\\tle\\2026/01/05\\MISSION_ALPHA.tle",
+    "ingested_at": "2026-01-05T12:34:46.728317Z",
+    "checksum": "57e6509f2118f47b4d26f31396b87c166724a17e52125079a715f46324f740a5",
+    "state_id": "STATE_04_ECLIPSE_MID",
+    "state_timestamp": "2026-01-05T12:29:00Z"
+  },
+  {
+    "type": "OEM",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\oem\\MISSION_ALPHA\\oem_20260105T122900000000Z.txt",
+    "ingested_at": "2026-01-05T12:34:46.743804Z",
+    "checksum": "b4dffb3215bb5e027fb271abf5acbad2e21f5fedc209954e2d214bcd5ec56c5f",
+    "state_id": "STATE_04_ECLIPSE_MID",
+    "state_timestamp": "2026-01-05T12:29:00Z"
+  },
+  {
+    "type": "AEM",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\aem\\MISSION_ALPHA\\aem_20260105T122900000000Z.txt",
+    "ingested_at": "2026-01-05T12:34:46.759533Z",
+    "checksum": "0a255d6db0e8215b8e1e62c761d277ce02baac15c38cc1ea5f5b7465eab828a1",
+    "state_id": "STATE_04_ECLIPSE_MID",
+    "state_timestamp": "2026-01-05T12:29:00Z"
+  },
+  {
+    "type": "Telemetry",
+    "spacecraft_id": "SC_ALPHA",
+    "path": "data\\telemetry\\SC_ALPHA\\telemetry_20260105T122900000000Z.json",
+    "ingested_at": "2026-01-05T12:34:46.771184Z",
+    "checksum": "c1fc536b29d4ce5c57745a69f117c0309012a9a9911182dabb0114086f4cadf3",
+    "state_id": "STATE_04_ECLIPSE_MID",
+    "state_timestamp": "2026-01-05T12:29:00Z"
+  },
+  {
+    "type": "LOG",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\logs\\MISSION_ALPHA\\log_20260105T122900000000Z.txt",
+    "ingested_at": "2026-01-05T12:34:46.786436Z",
+    "checksum": "47fc38ba69457dedaf75e60ee33c60281589511b9290377fcbf5028112a9dee2",
+    "state_id": "STATE_04_ECLIPSE_MID",
+    "state_timestamp": "2026-01-05T12:29:00Z"
+  },
+  {
+    "type": "TLE",
+    "mission_id": "MISSION_ALPHA",
+    "source": "CelesTrak",
+    "path": "data\\tle\\2026/01/05\\MISSION_ALPHA.tle",
+    "ingested_at": "2026-01-05T12:34:46.803641Z",
+    "checksum": "ed824d891f0c72e80d6621928eb96e88664dd5828d0fb3de7ef997272ccf68ba",
+    "state_id": "STATE_05_ECLIPSE_EXIT",
+    "state_timestamp": "2026-01-05T12:34:00Z"
+  },
+  {
+    "type": "OEM",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\oem\\MISSION_ALPHA\\oem_20260105T123400000000Z.txt",
+    "ingested_at": "2026-01-05T12:34:46.819090Z",
+    "checksum": "6b00fcddd58c905e00af5e9be975ee1c3d8bf36b9340a09255ec7a3f656e979b",
+    "state_id": "STATE_05_ECLIPSE_EXIT",
+    "state_timestamp": "2026-01-05T12:34:00Z"
+  },
+  {
+    "type": "AEM",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\aem\\MISSION_ALPHA\\aem_20260105T123400000000Z.txt",
+    "ingested_at": "2026-01-05T12:34:46.835491Z",
+    "checksum": "2289135b68f11791178aa2ccdf44d1df08156ac530bf8f17e85768609355e348",
+    "state_id": "STATE_05_ECLIPSE_EXIT",
+    "state_timestamp": "2026-01-05T12:34:00Z"
+  },
+  {
+    "type": "Telemetry",
+    "spacecraft_id": "SC_ALPHA",
+    "path": "data\\telemetry\\SC_ALPHA\\telemetry_20260105T123400000000Z.json",
+    "ingested_at": "2026-01-05T12:34:46.850647Z",
+    "checksum": "b9ddd3f1f177cc17f5c678bda5c952f4aacfcf7f90e398ee025fa09edd278cc7",
+    "state_id": "STATE_05_ECLIPSE_EXIT",
+    "state_timestamp": "2026-01-05T12:34:00Z"
+  },
+  {
+    "type": "LOG",
+    "mission_id": "MISSION_ALPHA",
+    "path": "data\\logs\\MISSION_ALPHA\\log_20260105T123400000000Z.txt",
+    "ingested_at": "2026-01-05T12:34:46.866900Z",
+    "checksum": "5162f18f7f661bea855183270575429272fd5e80851c894619f550bc1449ba40",
+    "state_id": "STATE_05_ECLIPSE_EXIT",
+    "state_timestamp": "2026-01-05T12:34:00Z"
+  }
+]

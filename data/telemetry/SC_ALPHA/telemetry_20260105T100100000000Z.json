@@ -1,0 +1,10 @@
+{
+  "timestamp": "2026-01-05T10:01:00Z",
+  "battery_voltage": 27.2,
+  "battery_current": 2.8,
+  "payload_temp_c": 32.6,
+  "attitude_mode": "INERTIAL_HOLD",
+  "solar_panel_current": 0.1,
+  "reaction_wheel_speed_rpm": 4305,
+  "gyro_drift_deg_hr": 0.021
+}
